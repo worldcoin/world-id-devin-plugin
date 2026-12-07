@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "world-id": {
+      "url": "https://auth.world.org/mcp",
+      "tokenScope": "user"
+    }
+  }
+}

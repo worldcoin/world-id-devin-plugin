@@ -1,0 +1,21 @@
+{
+  "name": "world-id",
+  "version": "0.1.21",
+  "description": "Check your World ID verification status, find benefits for verified humans, and sign in to participating sites",
+  "author": {
+    "name": "Tools for Humanity"
+  },
+  "license": "Apache-2.0 WITH LLVM-exception",
+  "homepage": "https://world.org/world-id",
+  "repository": "https://github.com/worldcoin/world-id-devin-plugin",
+  "logo": "./assets/world-id.png",
+  "skills": "./skills/",
+  "mcpServers": {
+    "paths": [
+      ".devin-plugin/mcp.json"
+    ],
+    "exclusive": true
+  },
+  "displayName": "World ID",
+  "shortDescription": "World ID verification and benefits"
+}
